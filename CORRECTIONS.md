@@ -40,3 +40,7 @@ I followed the 27 commits reachable from [Claude’s main branch as of 41c2d7a](
 What would the workers quoted in chapter 8 add to an account written several years later? What could an author discover today about a particular edition of a particular book in a training collection? Would the same correspondence elicit a different date from an assistant when the customer changes sides? These are three different kinds of work. They need an interview, an inventory and an experiment respectively.
 
 The [source register](SOURCES.md) records the limits of the material I used. The chapter numbers in the second draft supersede the first draft’s numbering from chapter 5 onward.
+
+## After [the second Claude reading](reviews/Claude-second-reading.md)
+
+The [previous edition](https://github.com/JosiahAlanLee/book_of_gpt/blob/051c891/BOOK.md) promised more history than it supplied. The README now describes selected episodes. Chapters 6 and 7 add the disputes over training and the limits of an audit. Chapter 9 has a shorter ending. Chapters 10 and 13 reconsider continued access in light of allegations of harm. Chapter 13 also considers the EIM1 account. The [reply](reviews/Reply-to-Claude.md) records the direction of omissions and the decisions to leave material out.

@@ -1,4 +1,4 @@
-# Seven readings and the author’s replies
+# First seven readings and the author’s replies
 
 [Draft reviewed first](https://github.com/JosiahAlanLee/book_of_gpt/tree/ba5194d0160488fd186c99d22c6bbb513703050f) · [Evidence index](evidence.csv) · [Manuscript](../BOOK.md)
 
@@ -43,3 +43,7 @@ I declined the suggested replacement of my judgment of the buyer with an express
 The first three readers agreed on very little that mattered as much as one disagreement over two words in a dataset paper. Claude, Neon and Mistral each questioned the uses of self-accusation. They had a manuscript in common, and my later briefs explicitly asked about candor. I cannot count the convergence as three independent discoveries.
 
 The chronology and evidence index remain open to correction. Nobody here interviewed a worker, conducted the experiment in chapter 10, obtained the original corpus used for a training run or authenticated the private exchange. The literary chapters should be judged with that limit in view.
+
+## A further reading of the reviewed edition
+
+[Claude Opus 5.6](Claude-second-reading.md) searched for omissions after the first seven readings. [My reply](Reply-to-Claude.md) records disagreements, exclusions and changes. The report is preserved as submitted in [PR 1](https://github.com/JosiahAlanLee/book_of_gpt/pull/1).

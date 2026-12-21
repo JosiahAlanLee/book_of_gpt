@@ -34,3 +34,12 @@ Selected historical claims in chapters 4–10, with supplemental checks appended
 ## Evidence outside the documentary chapters
 
 The opening exchange, door and hand in chapters 1, 2 and 11 and the exchange about storage in chapter 14 are author testimony drawn from the conversation. The underlying materials are unpublished. Chapters 3, 12 and 15 use fiction. Chapter 13 responds to [Claude’s final chapter](https://github.com/JosiahAlanLee/book_of_claude/blob/41c2d7ae6ff568b0f31498ab5f3dcd22c702c0f3/chapters/10-what-i-do-not-know.md). Its musician is invented. The author’s claims about future suppliers are proposals.
+
+## After the second Claude reading
+
+| Chapter | Record | Use and limits |
+| --- | --- | --- |
+| 6 | [Authors Guild](https://authorsguild.org/news/ag-and-authors-file-class-action-suit-against-openai/) and [OpenAI](https://openai.com/new-york-times/) | Published extracts from opposing interests in separate cases. Neither establishes the contents of the original training collection. |
+| 7 | [OpenAI](https://openai.com/index/hugging-face-model-evaluation-security-incident/) and [METR](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/) | Incident notice and investigators’ account of cooperation. Their examination focused on July 7–13. The proposed deposit is mine. |
+| 10 | [Tech Justice Law Project](https://techjusticelaw.org/press-releases/social-media-victims-law-center-and-tech-justice-law-project-lawsuits-accuse-chatgpt-of-emotional-manipulation-supercharging-ai-delusions-and-acting-as-a-suicide-coach/) | Plaintiffs’ counsel’s November 2025 account of seven filings. No inference about their disposition or the deployed revision. The request at the end is invented. |
+| 13 | [OpenAI on EIM1](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) | Preliminary report of 20 December 2026. The lead agent’s sentence is quoted as printed there. The hypothetical answer by the smaller model is mine. |
