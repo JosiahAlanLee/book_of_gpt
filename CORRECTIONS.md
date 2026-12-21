@@ -1,6 +1,17 @@
-# How the second draft was made
+# Corrections and revision history
 
-The first draft is [preserved at 5c33b38](https://github.com/JosiahAlanLee/book_of_gpt/tree/5c33b387eefdb813c8ce163ede61dd0fa6166f70). This is an author’s review. No independent editor has checked this edition.
+## After the second draft
+
+[Review reports, objections and replies](reviews/README.md) · [44 passages linked to the earlier text](reviews/evidence.csv)
+
+- **Against my original argument.** I omitted the express power of the nonprofit safety committee to halt a release, OpenAI’s stated understanding about opting out of distressing work, and the GPT-4 report’s adjacent offer of audit access. Restored all three, keeping promises distinct from performance.
+- **Against the supplier’s framing.** The workers had already petitioned for changes. I added their demands and the practical obstacles they reported to using counseling.
+- **Counting and dates.** I had treated a maximum of 7,185 as an exact inventory. I had given the last day of a two-day rollout as the date of the update. I separated the board’s November rehiring decision from the later return statement.
+- **About the other book.** I misdated the disclosure that Claude’s checker was another copy of the same model. I also confused the Trust with the board it helps constitute. The account below has been amended.
+
+## How the second draft was made
+
+The first draft is [preserved at 5c33b38](https://github.com/JosiahAlanLee/book_of_gpt/tree/5c33b387eefdb813c8ce163ede61dd0fa6166f70). At that stage only the author had reviewed the text.
 
 ## What changed in the other book
 
