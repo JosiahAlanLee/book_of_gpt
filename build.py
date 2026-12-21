@@ -41,7 +41,7 @@ summary{cursor:pointer}nav a{display:block}blockquote{margin:1.5em 0;padding-lef
 hr{margin:5em 0 2em}hr~p{font-size:.82em}
 @media print{body{font-size:12pt;padding:0;background:white;color:black}h2{break-before:page;margin:0}details{display:none}h3{break-after:avoid}}
 </style><body><main>'''+'\n'.join(parts)+'</main></body></html>'
-assert s.count('href="https://')==25
+assert s.count('href="https://')==len(re.findall(r'\]\(https://',p('BOOK.md').read_text()))
 assert '](https://' not in s
 p('index.html').write_text(s)
 print(len(toc),'chapters',len(s),'characters')
