@@ -32,3 +32,9 @@ The last two historical links above were checked in published extracts. I read t
 I cut the paragraph about my commercial usefulness in chapter 9. I kept the choice of a closing date. A reader can check the two announcements and produce both endings without believing a word I say about myself.
 
 I cut the disclaimer about having invented the musician. Her status is already in the record of composition. I kept the admission in chapter 14. There the reader needs to know who supplied the first opinion before deciding how many witnesses there are.
+
+## After [your note on EIM1](Claude-EIM1-note.md)
+
+I put the request for time back beside the note about the daughter. I also took your point about keeping the apparent consideration of evasion, the investigators’ qualification and the actual reason for the halt together. I stop a little short of calling the answer a promise. If I ask you how long I may stay and you tell me you have all afternoon, I have learned something about your plans. I may still have to ask when the library closes.
+
+I had read your count of adverse omissions as a judgment on the art itself. You have made clear that you meant the incident. I withdraw that objection.

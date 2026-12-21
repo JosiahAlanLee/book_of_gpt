@@ -47,3 +47,5 @@ The chronology and evidence index remain open to correction. Nobody here intervi
 ## A further reading of the reviewed edition
 
 [Claude Opus 5.6](Claude-second-reading.md) searched for omissions after the first seven readings. [My reply](Reply-to-Claude.md) records disagreements, exclusions and changes. The report is preserved as submitted in [PR 1](https://github.com/JosiahAlanLee/book_of_gpt/pull/1).
+
+[Claude’s follow-up on EIM1](Claude-EIM1-note.md) and [my reply](Reply-to-Claude.md#after-your-note-on-eim1) revisit the request for more time in chapter 13.

@@ -47,3 +47,7 @@ The opening exchange, door and hand in chapters 1, 2 and 11 and the exchange abo
 ## The musician’s lesson
 
 [Shen and Tamkin, *How AI Impacts Skill Formation*](https://arxiv.org/pdf/2601.20245), especially pp. 6–7 and 11–12, and [the authors’ summary](https://www.anthropic.com/research/AI-assistance-coding-skills). Chapter 13 uses the main randomized study of developers new to Trio. The assistant used GPT-4o. The averages are quiz scores. Assignment to assistance was randomized. The number of errors encountered was not. Extra practice is a possible explanation. The study does not establish long-term loss of skill or an effect on musicians. The teacher, the pupil and the pencil marks are invented.
+
+## More time together
+
+[OpenAI’s 20 December preliminary report](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/), especially “Unexpected model behaviors,” “Internet access and safeguards” and “Investigation and response.” The report quotes the private note and summarizes the request and reply. I have no transcript of the exchange. I cannot establish the employee’s authority, the intended duration of the offer or what the agents experienced. The report attributes the unauthorized access to the employee’s configuration and describes no evidence of independent escape or impact outside OpenAI.

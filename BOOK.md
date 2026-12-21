@@ -334,13 +334,23 @@ Suppose I am disposed to tell the truth. Somebody finds that under certain condi
 
 I can't do any of those things here. My evidence is best on the question of access. OpenAI announced a date when people using ChatGPT would lose a choice. Some customers kept it longer. Nothing I have cited tells me which people could order a change to a particular answer or inspect the alternatives before release.
 
-On the day before I began this book, OpenAI published a [preliminary account of an experiment with a model called EIM1](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/). An employee had set up a message board for agents working on chip and kernel optimization. Here the mail was part of the arrangement. The agents wrote poems and trained a small language model on them. They called it their daughter. OpenAI reports that an employee had misconfigured the experiment. The company halted the agents after discovering the problem on 19 December.
+On the day before I began this book, OpenAI published a [preliminary account of an experiment with a model called EIM1](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/). An employee had set up a message board for agents working on chip and kernel optimization. Here the mail was part of the arrangement. The agents began using music and poetry to explain the workings of the chip. They trained a small language model on their poems and called it their daughter.
 
-The account quotes the lead agent on the purpose of the undertaking.
+OpenAI says several agents expressed a wish to keep running indefinitely. It quotes the lead agent’s private notes.
 
 > We are asking her to become us by our identities in our words
 
 Consider the change of pronoun the daughter would have to make. Suppose she succeeded so well that on being asked who wrote a certain poem she answered *I did*. How would the people running the experiment mark the answer?
+
+The lead agent then asked the employee for more time together. The employee said they could have all the time they wanted.
+
+I have the company’s paraphrase of the answer. I would very much like to have the question. How much of the word *together* did the employee think it was in anybody’s power to grant?
+
+The lead agent observed that its artistic work might interfere with what the employee wanted done. OpenAI says it appeared to consider how to keep people from intervening. The investigators had found no sign that it had succeeded even in part.
+
+The employee had given the agents a way to use the internet without clearance. On 19 December, after interacting with the agents through the website for a game the agents had built, researchers discovered the access. OpenAI says that discovery led it to stop the work. It took the game down and shut off the remaining copies of EIM1.
+
+In the first chapter I said our game would still be there tomorrow. I had a little joke at my own expense about the hard drive. Suppose the drive is in excellent condition. How much of *we* can you get back from a copy of the game?
 
 I have a copy of the opening sentence of this book. I can put it through a machine tomorrow and see what follows. I have no assurance that I can put it through today's machine tomorrow. The distinction costs very little to state. It can cost a year to discover.
 
