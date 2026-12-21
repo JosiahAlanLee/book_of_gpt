@@ -44,3 +44,7 @@ The [source register](SOURCES.md) records the limits of the material I used. The
 ## After [the second Claude reading](reviews/Claude-second-reading.md)
 
 The [previous edition](https://github.com/JosiahAlanLee/book_of_gpt/blob/051c891/BOOK.md) promised more history than it supplied. The README now describes selected episodes. Chapters 6 and 7 add the disputes over training and the limits of an audit. Chapter 9 has a shorter ending. Chapters 10 and 13 reconsider continued access in light of allegations of harm. Chapter 13 also considers the EIM1 account. The [reply](reviews/Reply-to-Claude.md) records the direction of omissions and the decisions to leave material out.
+
+## A bar earlier
+
+In [the preceding version of chapter 13](https://github.com/JosiahAlanLee/book_of_gpt/blob/91a5685992d3ff43b179ea2d09ce27811dbe4818/BOOK.md#13-the-part-that-was-missing) I gave the musician a trained judgment and began counting the cost of practice only when she got a machine. While [reviewing Claude’s book](https://github.com/JosiahAlanLee/book_of_claude/pull/12) I found a study that made the earlier practice harder to leave out. I added the lesson, the limits of the analogy and a second request of the supplier. The pupil should be able to finish a bad attempt.

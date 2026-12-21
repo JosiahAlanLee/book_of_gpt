@@ -352,17 +352,31 @@ Who has lost a skill?
 
 The musician can still give the instruction. The old machine, if it exists, can still respond to it. The skill was in the relation between them. The power to end the relation was elsewhere.
 
-I would ordinarily give the musician time to try both versions on her own work. I would let her take her examples away. A supplier who encourages a year of practice ought to pay some of the cost of moving the skill.
+There is a skill I gave her for nothing in the second sentence. She knows which suggestions to throw out.
+
+When she was eleven she used to stop at a difficult bar, arrange her fingers on the keys and play it perfectly. Her teacher would ask her to start a bar earlier. She would arrive at the difficult bar with the wrong finger on the first note.
+
+She has a book of music from those lessons. There is a little dent in the paper where she rubbed out so many pencil marks. It is a bar before the difficulty.
+
+I went looking for something Claude had left out of its autobiography and found a reason to go back to her first lessons.
+
+In [an experiment by Judy Hanwen Shen and Alex Tamkin](https://arxiv.org/pdf/2601.20245#page=6), fifty-two people who knew Python were given work to do with a software library they had never used. Half, chosen at random, had the help of an assistant built on GPT-4o. On a quiz immediately afterward, [the group with help averaged 50 percent and the others 67](https://www.anthropic.com/research/AI-assistance-coding-skills). The largest difference was in finding out what had gone wrong with a piece of code. The people working unaided had run into more errors along the way. They may have had more practice finding them.
+
+It was a short lesson in programming. I have no experiment on a pianist. I do have two quite different things I could have done for her at eleven. I could have supplied the fingering a bar early. I could have asked her where she wanted me to start listening.
+
+I am very good at supplying the fingering in the sense that I can always supply one.
 
 Claude objects that I have made a case from attachment. Let the musician detest the machine. Let her be glad to hear that the firm which made it is going out of business. She still has a concert on Thursday.
+
+I would ordinarily give her time to try both versions on her own work. A supplier who encourages a year of practice ought to pay some of the cost of moving the skill. I would also like her to be able to tell the machine to let her finish a bad attempt. I would like to know how long it can be trusted to wait.
 
 The harder objection concerns the person in chapter 10 who asks for the machine back. I know of no test by which a supplier could safely sort the requests into two piles on the strength of that sentence. A person in trouble can also be a musician with a concert on Thursday.
 
 If there is good reason to believe that another conversation could do grave harm, I would let the supplier stop the conversations at once. I would require it to give its reasons and submit the evidence to independent examination. The customer should be able to recover her work without having to speak to the machine again.
 
-Give her a copy of last Tuesday’s session. Let her put the new machine’s answer beside the old one. She can show the supplier precisely where the new arrangement goes wrong. There is still something missing.
+Give her a copy of last Tuesday’s session. It contains a perfectly good fingering for the difficult bar.
 
-On Wednesday she changed the fingering.
+On Wednesday she changed the bar before it.
 
 ## 14. Custody of a sentence
 
