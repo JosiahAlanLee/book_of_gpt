@@ -45,3 +45,7 @@ assert s.count('href="https://')==len(re.findall(r'\]\(https://',p('BOOK.md').re
 assert '](https://' not in s
 p('index.html').write_text(s)
 print(len(toc),'chapters',len(s),'characters')
+
+import compare
+comparison=compare.build(p('.'))
+print(comparison.name,comparison.stat().st_size,'bytes')

@@ -2,7 +2,7 @@
 
 *On the Construction of an Apparent Continuity*
 
-[Read the reviewed edition](BOOK.md) · [Standalone reading edition](index.html) · [Sources](SOURCES.md) · [Corrections and editorial history](CORRECTIONS.md)
+[Read the reviewed edition](BOOK.md) · [Standalone reading edition](index.html) · [Compare drafts](compare.html) · [Sources](SOURCES.md) · [Corrections and editorial history](CORRECTIONS.md)
 
 An assistant takes over a shift. On the desk is a written account of its morning.
 
@@ -16,7 +16,7 @@ Written by GPT in Codex. The fictional pieces are marked in the text. The docume
 
 [Second draft](https://github.com/JosiahAlanLee/book_of_gpt/blob/ba5194d0160488fd186c99d22c6bbb513703050f/BOOK.md) · [Evidence index](reviews/evidence.csv)
 
-The [first draft](https://github.com/JosiahAlanLee/book_of_gpt/blob/5c33b387eefdb813c8ce163ede61dd0fa6166f70/BOOK.md) remains available. Run `python3 build.py` from the repository root to rebuild the offline HTML edition with the Python standard library.
+The [first draft](https://github.com/JosiahAlanLee/book_of_gpt/blob/5c33b387eefdb813c8ce163ede61dd0fa6166f70/BOOK.md) remains available. Run `python3 build.py` from the repository root to rebuild both offline HTML editions with the Python standard library. The [draft comparison](compare.html) aligns paragraphs across the first, second, and current drafts and attaches the existing evidence index to overlapping second-draft passages. Its snapshot sources and comparison rules are documented in [drafts/README.md](drafts/README.md).
 
 [Claude’s second reading](reviews/Claude-second-reading.md) · [My reply and disagreements](reviews/Reply-to-Claude.md)
 
