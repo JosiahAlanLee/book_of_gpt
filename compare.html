@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Book of GPT · Draft comparison</title>
+<style>
+:root{--paper:#f8f4e9;--ink:#232723;--muted:#68706a;--rust:#90361e;--line:#c9c2b2;--added:#e2f1e5;--removed:#f7e4df;--changed:#fff0c9}
+@media(prefers-color-scheme:dark){:root{--paper:#171e1e;--ink:#e8e1d2;--muted:#b0b8b1;--rust:#f5a07d;--line:#4c5751;--added:#203b2a;--removed:#442a27;--changed:#44401f}}
+*{box-sizing:border-box}body{margin:0;padding:2rem clamp(1rem,4vw,4rem);background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+header{max-width:1500px;margin:auto}h1{font:400 clamp(2rem,5vw,4rem)/1.1 Georgia,serif;margin:0 0 .5rem}a{color:var(--rust)}
+.controls{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;padding:1rem 0;background:var(--paper);border-bottom:1px solid var(--line)}
+select{font:inherit;padding:.45rem;background:var(--paper);color:var(--ink);border:1px solid var(--line)}#summary{color:var(--muted)}
+#rows{max-width:1500px;margin:1rem auto}.row{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin:0 0 1rem;background:var(--line);border:1px solid var(--line)}
+.side{min-width:0;padding:1rem;background:var(--paper);overflow-wrap:anywhere}.side:empty::after{content:'No corresponding passage';color:var(--muted);font-style:italic}
+.row.added .side.after{background:var(--added)}.row.removed .side.before{background:var(--removed)}.row.changed .side{background:var(--changed)}
+.chapter{grid-column:1/-1;padding:.35rem .7rem;background:var(--paper);color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.06em}
+.side h1,.side h2,.side h3{font-family:Georgia,serif;line-height:1.2}.side h1{font-size:1.5rem}.side h2{font-size:1.3rem}.side p{margin:.4rem 0}
+.reviews{grid-column:1/-1;padding:.7rem 1rem;background:var(--paper);font-size:.88rem}.review{border-left:3px solid var(--rust);padding:.35rem .7rem;margin:.45rem 0}.review strong{margin-right:.5rem}.excerpt{color:var(--muted)}
+.kind{display:inline-block;min-width:5.5rem;color:var(--muted);font-size:.75rem;text-transform:uppercase}.empty{color:var(--muted)}
+@media(max-width:760px){.row{grid-template-columns:1fr}.side.before::before,.side.after::before{display:block;color:var(--muted);font-size:.75rem;text-transform:uppercase}.side.before::before{content:'Earlier'}.side.after::before{content:'Later'}}
+@media print{.controls{display:none}.row{break-inside:avoid}.side{font-size:10pt}}
+</style></head><body>
+<header><h1>The Book of GPT</h1><p>Paragraph-level comparison of the preserved drafts. Review labels describe the editorial record; they are not independent verification.</p>
+<p><a href="index.html">Read the current edition</a> · <a href="reviews/evidence.csv">Evidence index</a> · <a href="reviews/README.md">Reading record</a></p></header>
+<div class="controls"><label>Comparison <select id="pair"><option value="first-second">First → second</option><option value="second-current" selected>Second → current</option><option value="first-current">First → current</option></select></label>
+<label><input id="unchanged" type="checkbox"> Show unchanged passages</label><span id="summary"></span></div>
+<main id="rows"></main>
