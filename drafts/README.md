@@ -15,9 +15,11 @@ The current side of each comparison is always the root `BOOK.md`.
 `compare.py` splits each Markdown document into blank-line blocks and retains
 source line spans. It uses Python's `difflib.SequenceMatcher` with automatic
 junk detection disabled. Equal blocks are unchanged; insertions and deletions
-are added and removed passages; replacements are paired in reading order and
-marked changed. Unequal replacement groups retain any unpaired passage as an
-addition or removal.
+are added and removed passages. Within a replaced run, passages are paired by
+their wording and marked changed: the alignment keeps both drafts in reading
+order and has the greatest total word similarity. Passages that share less than
+40% of their words, or a heading and a paragraph, are never paired; they are
+shown as a removal and an addition.
 
 `reviews/evidence.csv` refers to line ranges in the second draft. A review is
 attached to every second-draft block overlapped by its cited range. The review

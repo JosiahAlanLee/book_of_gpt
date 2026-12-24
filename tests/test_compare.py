@@ -47,6 +47,30 @@ class CompareTests(unittest.TestCase):
         kinds = {row['type'] for row in compare.compare_blocks(before, after)}
         self.assertEqual(kinds, {'same', 'removed', 'changed', 'added'})
 
+    def test_rewritten_passages_pair_by_wording_not_position(self):
+        before = compare.parse_blocks(
+            'The door was painted green in the spring.\n\nA witness signs the ledger twice.\n\nNobody kept the receipt.\n')
+        after = compare.parse_blocks(
+            'An entirely new opening about rain.\n\nThe door was painted blue in the spring.\n\n'
+            'Another insertion, on music.\n\nA witness signs the ledger once.\n')
+        rows = compare.compare_blocks(before, after)
+        changed = [(row['before']['text'], row['after']['text']) for row in rows if row['type'] == 'changed']
+        self.assertEqual(changed, [
+            ('The door was painted green in the spring.', 'The door was painted blue in the spring.'),
+            ('A witness signs the ledger twice.', 'A witness signs the ledger once.')])
+        self.assertEqual([row['before']['text'] for row in rows if row['type'] == 'removed'],
+                         ['Nobody kept the receipt.'])
+
+    def test_every_passage_appears_once_in_reading_order(self):
+        drafts = {key: compare.parse_blocks((ROOT / relative).read_text(encoding='utf-8'))
+                  for key, relative, _ in compare.DRAFTS}
+        for old, new in (('first', 'second'), ('second', 'current'), ('first', 'current')):
+            rows = compare.compare_blocks(drafts[old], drafts[new])
+            for side, blocks in (('before', drafts[old]), ('after', drafts[new])):
+                with self.subTest(old=old, new=new, side=side):
+                    self.assertEqual([row[side]['startLine'] for row in rows if row[side]],
+                                     [block.start_line for block in blocks])
+
     def test_build_writes_self_contained_offline_page(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

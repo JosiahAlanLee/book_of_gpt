@@ -17,6 +17,9 @@ DRAFTS = (
     ('current', 'BOOK.md', 'Current edition'),
 )
 
+# Two passages count as versions of each other above this share of common words.
+PAIR_THRESHOLD = 0.4
+
 
 @dataclass
 class Block:
@@ -110,8 +113,44 @@ def attach_evidence(blocks: list[Block], csv_path: Path) -> int:
     return attached
 
 
+def similarity(before: Block, after: Block) -> float:
+    """How alike two passages are, from 0 to 1. A heading only matches a heading."""
+    if (before.rendered[:2] == '<h') != (after.rendered[:2] == '<h'):
+        return 0.0
+    matcher = SequenceMatcher(None, normalized(before).split(), normalized(after).split(), autojunk=False)
+    if matcher.real_quick_ratio() < PAIR_THRESHOLD or matcher.quick_ratio() < PAIR_THRESHOLD:
+        return 0.0
+    return matcher.ratio()
+
+
+def pair_rewritten(old: list[Block], new: list[Block]) -> list[tuple[Block | None, Block | None]]:
+    """Pair rewritten passages by their wording, keeping both drafts in reading order.
+
+    The alignment with the greatest total similarity wins. Passages that share too
+    little wording to be versions of each other stay unpaired.
+    """
+    gain = [[max(0.0, similarity(a, b) - PAIR_THRESHOLD) for b in new] for a in old]
+    best = [[0.0] * (len(new) + 1) for _ in range(len(old) + 1)]
+    for i in reversed(range(len(old))):
+        for j in reversed(range(len(new))):
+            best[i][j] = max(best[i + 1][j], best[i][j + 1], best[i + 1][j + 1] + gain[i][j])
+    pairs: list[tuple[Block | None, Block | None]] = []
+    i = j = 0
+    while i < len(old) or j < len(new):
+        if i < len(old) and j < len(new) and gain[i][j] and best[i][j] == best[i + 1][j + 1] + gain[i][j]:
+            pairs.append((old[i], new[j]))
+            i, j = i + 1, j + 1
+        elif i < len(old) and (j == len(new) or best[i][j] == best[i + 1][j]):
+            pairs.append((old[i], None))
+            i += 1
+        else:
+            pairs.append((None, new[j]))
+            j += 1
+    return pairs
+
+
 def compare_blocks(before: list[Block], after: list[Block]) -> list[dict[str, Any]]:
-    """Align blocks with SequenceMatcher and pair replacements in reading order."""
+    """Align identical blocks first, then pair the rewritten ones between them."""
     matcher = SequenceMatcher(None, [normalized(block) for block in before],
                               [normalized(block) for block in after], autojunk=False)
     rows: list[dict[str, Any]] = []
@@ -128,11 +167,7 @@ def compare_blocks(before: list[Block], after: list[Block]) -> list[dict[str, An
             rows.extend({'type': 'added', 'before': None, 'after': block.data()}
                         for block in after[j1:j2])
             continue
-        old = before[i1:i2]
-        new = after[j1:j2]
-        for offset in range(max(len(old), len(new))):
-            before_block = old[offset] if offset < len(old) else None
-            after_block = new[offset] if offset < len(new) else None
+        for before_block, after_block in pair_rewritten(before[i1:i2], after[j1:j2]):
             kind = 'changed' if before_block and after_block else 'removed' if before_block else 'added'
             rows.append({
                 'type': kind,
