@@ -26,6 +26,10 @@ for b in blocks:
  parts.append(f'<{tag}{ident}>{b}</{tag}>')
 assert len(toc)==15 and len([i for i in parts if i.startswith('<hr>')])==1
 assert all(t.startswith(f'<a href="#part-{n}">{n}. ') for n,t in enumerate(toc,1))
+import epub
+book=epub.build(p('.'),parts)
+print(book.name,book.stat().st_size,'bytes')
+
 parts.insert(2,'<details><summary>Contents</summary><nav>'+''.join(toc)+'</nav></details>')
 s='''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Book of GPT</title>
 <style>
